@@ -43,3 +43,6 @@ jobs:
           echo "🧪 Running DRY-RUN release - NO packages will be published!"
           echo "This will analyze commits and show what would be released."
           devbox run --config=shells/devbox-fast.json release-dry-run
+        env:
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
